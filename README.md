@@ -50,3 +50,56 @@ The dataset contains no missing values and reflects realistic insurance pricing 
 ---
 
 ## Project Structure
+
+---
+
+## Google Colab Notebook
+The analysis was conducted using Google Colab.  
+Access the notebook here:
+
+🔗 **[Insert your Google Colab notebook link here]**
+
+> Ensure the notebook is shared with **“Anyone with the link”** permissions.
+
+---
+
+## Modeling Approach
+Three predictive models were developed and compared:
+
+- **Linear Regression** – baseline, interpretable model  
+- **Decision Tree Regressor** – rule-based, interpretable model  
+- **Random Forest Regressor** – ensemble model with superior performance  
+
+Models were evaluated using:
+- R² (Coefficient of Determination)
+- RMSE (Root Mean Squared Error)
+- MAE (Mean Absolute Error)
+
+---
+
+## Key Insights
+- Random Forest achieved the best predictive performance.
+- Smoking status is the most influential factor affecting insurance charges.
+- Age and BMI significantly increase predicted costs.
+- Gender and region have relatively minor impact.
+- Decision Tree visualization improves model transparency.
+
+---
+
+## Ethics and Interpretability
+This project considers ethical implications in insurance pricing, including potential bias and fairness concerns. Interpretable models and visualizations were used to ensure transparency. Predictive models are intended to support, not replace, human decision-making.
+
+---
+
+## How to Run the Project
+1. Open the Google Colab notebook using the link above.
+2. Upload the dataset to Colab or mount Google Drive.
+3. Run cells sequentially from top to bottom.
+4. View results, saved visuals, and exported model performance files.
+
+---
+
+## Author
+Tarisai Blessing Makaba  
+Master’s in Business Analytics  
+ISOM 835
